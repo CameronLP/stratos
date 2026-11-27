@@ -1,3 +1,9 @@
+# Install icon
+icon_dir = get_option('datadir') / 'icons' / 'hicolor' / 'scalable' / 'apps'
+install_data('icons/hicolor/scalable/apps/dev.cameron.Stratos.svg',
+  install_dir: icon_dir
+)
+
 desktop_file = i18n.merge_file(
         input: 'dev.cameron.Stratos.desktop.in',
        output: 'dev.cameron.Stratos.desktop',
