@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.cameron.Stratos</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Stratos</name>
+  <summary>Stream music from SoundCloud</summary>
+  <description>
+    <p>A native GNOME app for streaming music from SoundCloud.</p>
+  </description>
+</component>

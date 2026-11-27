@@ -1,0 +1,4 @@
+data/dev.cameron.Stratos.desktop.in
+data/dev.cameron.Stratos.metainfo.xml.in
+src/stratos/window.py
+src/stratos/application.py

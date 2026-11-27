@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Stratos
+Comment=Stream music from SoundCloud
+Type=Application
+Exec=stratos
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+Keywords=SoundCloud;Music;Stream;
+Icon=dev.cameron.Stratos

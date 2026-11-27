@@ -1,0 +1,25 @@
+#!@PYTHON@
+
+import os
+import sys
+import signal
+
+pkgdatadir = os.environ.get('PKGDATADIR', '@pkgdatadir@')
+localedir = '@localedir@'
+version = '@VERSION@'
+
+signal.signal(signal.SIGINT, signal.SIG_DFL)
+
+sys.path.insert(1, pkgdatadir)
+
+import gettext
+gettext.bindtextdomain('dev.cameron.Stratos', localedir)
+gettext.textdomain('dev.cameron.Stratos')
+
+if __name__ == '__main__':
+    import gi
+    gi.require_version('Gtk', '4.0')
+    gi.require_version('Adw', '1')
+
+    from stratos import main
+    sys.exit(main.main(version))
